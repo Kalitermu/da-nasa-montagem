@@ -1,48 +1,130 @@
+cat << 'EOF' > index.html
 <!DOCTYPE html>
 <html>
+
 <head>
 <meta charset="UTF-8">
 <title>DA NASA Montagem de Móveis</title>
+
 <style>
+
 body{
 font-family: Arial;
-background:#f4f4f4;
+margin:0;
+background:#f5f5f5;
 text-align:center;
-padding:20px;
+font-size:28px;
 }
 
-.container{
-background:white;
-padding:30px;
-border-radius:10px;
-max-width:600px;
-margin:auto;
-box-shadow:0 0 10px rgba(0,0,0,0.1);
+header{
+background:black;
+color:white;
+padding:70px;
+}
+
+nav{
+background:#222;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:24px;
+}
+
+.logo{
+font-size:120px;
+margin-bottom:20px;
 }
 
 h1{
-color:#0a7cff;
+color:orange;
+margin:0;
+font-size:54px;
+}
+
+h2{
+font-size:40px;
+margin-top:50px;
+}
+
+p{
+font-size:28px;
+}
+
+.servicos{
+background:white;
+padding:70px;
+}
+
+.botao{
+margin-top:30px;
 }
 
 button{
+background:orange;
+border:none;
+padding:30px;
+font-size:30px;
+cursor:pointer;
+border-radius:14px;
+margin:10px;
+}
+
+.ligar{
+background:#28a745;
+color:white;
+}
+
+section{
+padding:70px;
+}
+
+footer{
+background:black;
+color:white;
+padding:60px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
 background:#25D366;
 color:white;
-border:none;
-padding:15px 25px;
-font-size:18px;
-border-radius:8px;
-cursor:pointer;
+font-size:45px;
+padding:25px;
+border-radius:50%;
+text-decoration:none;
 }
+
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
 
-<h1>🔧 DA NASA Montagem de Móveis</h1>
+<div class="logo">🛠️</div>
+
+<h1>DA NASA Montagem de Móveis</h1>
 
 <p>Montagem profissional de móveis</p>
+
+</header>
+
+<nav>
+
+<a href="#">Início</a>
+<a href="#">Serviços</a>
+<a href="#">Sobre</a>
+<a href="#">Contato</a>
+
+</nav>
+
+<div class="servicos">
 
 <h2>Serviços</h2>
 
@@ -52,19 +134,100 @@ cursor:pointer;
 <p>✔ Montagem de Camas</p>
 <p>✔ Montagem de móveis em geral</p>
 
-<br>
+<div class="botao">
 
-<a href="https://wa.me/5513981399859">
-<button>Solicitar Orçamento no WhatsApp</button>
+<a href="tel:+5513981399859">
+<button class="ligar">📞 Ligar Agora</button>
 </a>
 
-<br><br>
-
-<p><b>Kenny Cristian Costa dos Santos</b></p>
-<p>Rua Roberto Santos 555</p>
-<p>WhatsApp: (13) 98139-9859</p>
+<a href="https://wa.me/5513981399859">
+<button>💬 WhatsApp</button>
+</a>
 
 </div>
 
+</div>
+
+<section>
+
+<h2>Sobre o serviço</h2>
+
+<p>
+Especialista em montagem de móveis residenciais e comerciais.
+Trabalho rápido, seguro e com acabamento profissional.
+</p>
+
+<p>
+Atendimento em Praia Grande e região.
+</p>
+
+</section>
+
+<section>
+
+<h2>Por que escolher nosso serviço?</h2>
+
+<p>✔ Atendimento rápido</p>
+<p>✔ Profissional experiente</p>
+<p>✔ Ferramentas profissionais</p>
+<p>✔ Montagem segura</p>
+<p>✔ Preço justo</p>
+
+</section>
+
+<section>
+
+<h2>Móveis que montamos</h2>
+
+<p>✔ Guarda-roupa</p>
+<p>✔ Armários de cozinha</p>
+<p>✔ Painel de TV</p>
+<p>✔ Estantes</p>
+<p>✔ Cômodas</p>
+<p>✔ Camas</p>
+
+</section>
+
+<section>
+
+<h2>Localização</h2>
+
+<iframe
+width="95%"
+height="380"
+style="border:0"
+loading="lazy"
+src="https://maps.google.com/maps?q=Rua%20Roberto%20Santos%20555&t=&z=15&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+<section>
+
+<h2>Avaliações</h2>
+
+<p>⭐⭐⭐⭐⭐</p>
+<p>"Serviço rápido e muito bem feito!"</p>
+
+<p>⭐⭐⭐⭐⭐</p>
+<p>"Montagem perfeita do guarda-roupa."</p>
+
+</section>
+
+<footer>
+
+<h3>Contato</h3>
+
+<p>Kenny Cristian Costa dos Santos</p>
+<p>Rua Roberto Santos 555</p>
+<p>WhatsApp: (13) 98139-9859</p>
+
+</footer>
+
+<a href="https://wa.me/5513981399859" class="whatsapp">
+💬
+</a>
+
 </body>
 </html>
+EOF
